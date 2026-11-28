@@ -1,7 +1,7 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
-TOKEN = "PEGA_AQUI_TU_TOKEN"
+TOKEN = "9164616644:AAG8Vbly73WviFl72mCCs06E_oxim5Gij_Y"
 
 # Historial en memoria
 historial = {}
